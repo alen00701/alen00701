@@ -26,4 +26,4 @@ I work on machine learning, mostly computer vision and NLP.
 
 ### Contact
 
-alen.kazhymukan@gmail.com
+kazhymukan.alen@gmail.com
